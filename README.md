@@ -1,2 +1,1 @@
-# Flappy-Bird-Game with JavaScript
-# bird-fly-game
+# bird-fly-game with javascript
